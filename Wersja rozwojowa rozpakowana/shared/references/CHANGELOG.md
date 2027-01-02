@@ -1,5 +1,18 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.9 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
+- 3.102.8 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
+- 3.102.7 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
+- 3.102.6 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
+- 3.102.5 (2026-12-30): kalkulatory: odsetki za zwłokę (podatki, ZUS), umowy handlowe sprzed 2020, limit stopy umownej, alimenty (wpłata przed terminem i ze wskazaniem raty, termin w dzień wolny), kwoty ogłaszane okresowo (ELI, NBP 2026-12-30)
+- 3.102.4 (2026-12-29): FAKTY_v2 F1B: kwota, data i nazwa z dokumentu ustanawiającego, nie z pisma; przegląd odwrotny dokumentów; przeszukanie akt przed pustym polem (M-1–M-6)
+- 3.102.3 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+- 3.102.2 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+- 3.102.1 (2026-12-27): eli_art_extract.py: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący)
+- 3.102.0 (2026-12-27): MOD-PEER-REVIEW R-21…R-23: uwaga recenzenta to wada ze skutkiem, zarzut z przepisu tylko po jego odczycie, kontrola własnych uwag przed oddaniem raportu
+- 3.101.0 (2026-12-27): MOD-PEER-REVIEW R-20: poprawka recenzenta nie dokłada warunków do żądania ani ustępstw do pisma
+- 3.100.2 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
+- 3.100.1 (2026-12-26): shared/tools/zgodnosc_pliku.py: kolumna tabeli „Załącznik” nie jest spisem załączników (zgodny plik był odrzucany: „w projekcie 7, w pliku 0”)
 - 3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
 - 3.99.98 (2026-12-24): Moduł dziedzinowy innego kraju: ścieżka dr-NN prowadzi do dziedziny o tym samym numerze w pakiecie wybranego kraju, brak odpowiednika oznacza „nie dotyczy”

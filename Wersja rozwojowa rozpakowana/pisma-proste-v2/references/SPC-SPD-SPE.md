@@ -12,6 +12,8 @@
 *Ładuj gdy: użytkownik ma tytuł egzekucyjny (wyrok, nakaz, ugoda, akt notarialny)
 i chce uzyskać klauzulę wykonalności, aby przekazać sprawę komornikowi.*
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o klauzulę wykonalności”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPC — Wniosek o Nadanie Klauzuli Wykonalności”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
@@ -24,7 +26,8 @@ brzmienie cytuj z ELI, nie z modułu.
 □ Typ tytułu egzekucyjnego (wyrok / nakaz zapłaty / akt notarialny / ugoda sądowa)
 □ Sygnatura sprawy lub repertorium notarialne
 □ Data uprawomocnienia (dla orzeczeń sądowych)
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy; PESEL lub NIP osoby fizycznej, gdy tytułem jest akt notarialny —
+  wniosek jest wtedy pierwszym pismem w sprawie)
 □ Dane dłużnika (imię i nazwisko / firma, adres)
 □ Sąd, który wydał orzeczenie (właściwy do nadania klauzuli)
 ```
@@ -36,7 +39,7 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[NIP firmy; przy akcie notarialnym także PESEL osoby fizycznej]
 
                         [Nazwa Sądu — właściwy do nadania klauzuli]
                         [Wydział]
@@ -86,6 +89,8 @@ Załączniki:
 *Ładuj gdy: użytkownik ma tytuł wykonawczy (tytuł egzekucyjny z klauzulą)
 i chce wszcząć egzekucję u komornika. Brak opłaty sądowej — opłaty egzekucyjne
 pobiera komornik zgodnie z ustawą o kosztach komorniczych.*
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o wszczęcie egzekucji”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPD — Wniosek o Wszczęcie Postępowania Egzekucyjnego”)
 
@@ -182,6 +187,8 @@ Załączniki:
 Brak opłaty sądowej. Dokument nie jest pismem procesowym — jest prywatnym
 wezwaniem dłużnika.*
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wezwanie do zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spc-spd-spe-podstawy` (sekcja „SEKCJA SPE — Wezwanie Przedsądowe do Zapłaty”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
@@ -191,13 +198,16 @@ brzmienie cytuj z ELI, nie z modułu.
 ## DANE WYMAGANE
 
 ```
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy)
 □ Dane dłużnika (imię i nazwisko / firma, adres)
 □ Podstawa zobowiązania (umowa, delikt, bezpodstawne wzbogacenie — data i opis)
 □ Kwota należności głównej
 □ Data, od której naliczane są odsetki
 □ Termin do zapłaty (standardowo 7 lub 14 dni od doręczenia)
-□ Numer rachunku bankowego do zapłaty
+□ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
+  a w części roboczej informacja, że podany numer jest nieprawidłowy)
+□ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
+  środki od odbiorcy”, reklamacja, potrącenie)
 □ Forma doręczenia (list polecony za potwierdzeniem odbioru — zalecana)
 ```
 
@@ -208,7 +218,7 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
 [Imię i nazwisko / Nazwa firmy Dłużnika]
 [Adres]
@@ -235,6 +245,9 @@ Powyższa należność wynika z [opisu stosunku prawnego: umowy z dnia [data] /
 świadczenia nienależnego / szkody wyrządzonej w dniu [data] / innej podstawy].
 
 [Opis zdarzenia: co, kiedy, ile — bez zbędnych emocji, rzeczowo.]
+
+[Gdy dłużnik podał powód zwłoki lub odmowy: przytocz go i odpowiedz na niego wprost, osobno na każdy
+powód. Uznanie długu przytocz dosłownie, z datą.]
 
 Wobec braku zapłaty w wyznaczonym terminie zostanie skierowane
 powództwo do właściwego sądu, co wiązać się będzie z koniecznością

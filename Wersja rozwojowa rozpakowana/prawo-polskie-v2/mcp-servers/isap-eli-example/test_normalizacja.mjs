@@ -182,17 +182,27 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   _resetEliZapasowy(); wolane.length = 0;
   const rzuca = async (u) => { wolane.push(u); if (u.startsWith("https://api.sejm")) throw new Error("LAW_SOURCE_VERIFICATION_REQUIRED:api.sejm.gov.pl"); return odp(200, "application/pdf", "%PDF-1.7"); };
   assert.strictEqual(await (await eliFetch(`${G}/text.pdf`, 1000, { fetchFn: rzuca, teraz })).text(), "%PDF-1.7");
-  // 404 głównego = brak aktu, nie odmowa: bez pytania zapasowego.
+  // 404 jest brakiem aktu dopiero, gdy potwierdzi go drugi host; nie przełącza hosta na 10 min.
   _resetEliZapasowy(); wolane.length = 0;
   const brak = async (u) => { wolane.push(u); return odp(404, "application/json", "{}"); };
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: brak, teraz })).status, 404);
-  assert.strictEqual(wolane.length, 1);
+  assert.strictEqual(wolane.length, 2);
+  wolane.length = 0;
+  const jeden = async (u) => { wolane.push(u); return u.startsWith("https://api.sejm") ? odp(404, "text/plain", "Act not found") : odp(200, "application/json", '{"ELI":"DU/1997/517"}'); };
+  assert.deepStrictEqual(await (await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz })).json(), { ELI: "DU/1997/517" });
+  await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz });
+  assert.strictEqual(wolane[2], G, "po 404 następne zapytanie znowu najpierw do głównego hosta");
   // Oba hosty odmawiają: zwraca ostatnią odpowiedź (warstwa wyżej zgłasza błąd), nie zgaduje treści.
   _resetEliZapasowy();
   const oba = async () => odp(503, "text/html", "<html>przerwa</html>");
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
   _resetEliZapasowy();
-  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }
+  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 dopiero po potwierdzeniu"); }
+
+// Strona wspólna dwóch aktów: nagłówek z dwiema pozycjami nie jest treścią przepisu (DU/2005/825).
+{ const { stripPdfPageHeaders } = await import("../wspolne/akt-pdf.mjs");
+  assert.strictEqual(stripPdfPageHeaders("§ 1. Przepis\nDziennik Ustaw Nr 98 — 6362 — Poz. 824 i 825\nciąg dalszy (Dz. U. poz. 824 i 825)"), "§ 1. Przepis\nciąg dalszy (Dz. U. poz. 824 i 825)");
+  console.log("OK: nagłówek strony dwóch aktów poza treścią przepisu"); }
 
 // Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
 { const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");
@@ -442,3 +452,10 @@ import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-
   assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^1", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "nowe_brzmienie", "uchylony i nadany na nowo: nie „uchylony”");
   assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^4", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "uchylenie");
   console.log("OK: indeks górny z druku PDF, listy i zakresy artykułów, uchylenie całego działu (art. 576¹ k.c.)"); }
+
+// Własny artykuł ustawy ogłoszonej po t.j. o tym samym numerze co pytany, odsyłający do pytanego aktu (DU/2026/1003 a art. 109 k.p.c.).
+{ const { zmianaArtykuluZNoweli } = await import("./isap-eli-mcp-server.js");
+  const N = "Art. 1. Ustawa określa zasady.\nArt. 2. 1. Do odwołania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.\nArt. 3. W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego w art. 5 uchyla się § 2.\nArt. 4. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\n";
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "2", "2026-07-27", "Kodeks postępowania cywilnego"), null, "własny art. 2 to nie zmiana art. 2 k.p.c.");
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "5", "2026-07-27", "Kodeks postępowania cywilnego").artykul_noweli, "3");
+  console.log("OK: własny artykuł noweli o numerze pytanego przepisu nie jest jego zmianą"); }

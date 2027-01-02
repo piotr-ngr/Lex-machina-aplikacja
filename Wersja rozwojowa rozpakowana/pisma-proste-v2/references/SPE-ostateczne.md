@@ -13,6 +13,8 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wezwanie do zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy` (sekcja „SPE-OSTATECZNE — Ostateczne Wezwanie Przedsądowe do Zapłaty — podstawa prawna (prawo polskie)”)
 
 Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
@@ -24,13 +26,17 @@ brzmienie cytuj z ELI, nie z modułu.
 ## DANE WYMAGANE
 
 ```
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
-□ Dane dłużnika (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy)
+□ Dane dłużnika (imię i nazwisko / firma, adres, NIP firmy)
 □ Podstawa zobowiązania (umowa, faktura, data)
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
-□ [B2B] Kwota ryczałtu windykacyjnego (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
+□ [B2B] Kwota ryczałtu windykacyjnego, osobno dla każdej transakcji, z podaną podstawą takiego liczenia (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
 □ Termin do zapłaty (3–5 dni roboczych)
-□ Numer rachunku bankowego do zapłaty
+□ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
+  a w piśmie przewodnim zdanie dla klienta: numer nie przechodzi kontroli cyfr kontrolnych, pewnie jest w nim pomyłka,
+  trzeba go porównać z umową rachunku lub bankiem przed wysłaniem wezwania)
+□ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
+  środki od odbiorcy”, reklamacja, potrącenie)
 □ Czy wierzyciel jest abonentem BIG/KRD? (wpis po bezskutecznym upływie terminu)
 □ Forma doręczenia (list polecony za potwierdzeniem odbioru — obowiązkowe)
 ```
@@ -44,12 +50,12 @@ brzmienie cytuj z ELI, nie z modułu.
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 [e-mail: XXXXXXXXX]
 
 [Imię i nazwisko / Nazwa firmy Dłużnika]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 
         OSTATECZNE PRZEDSĄDOWE WEZWANIE DO ZAPŁATY
 
@@ -76,6 +82,9 @@ Powyższe wymagalne wierzytelności wynikają z [umowy nr [numer] zawartej
 dnia [data] / faktury VAT nr [numer] z dnia [data] / innej podstawy].
 Termin płatności upłynął dnia [data]. Wezwanie do zapłaty z dnia [data
 poprzedniego wezwania] pozostało bez odpowiedzi / zostało zignorowane.
+
+[Gdy dłużnik podał powód zwłoki lub odmowy: przytocz go i odpowiedz na niego wprost, jednym lub
+dwoma zdaniami, osobno na każdy powód. Uznanie długu przytocz dosłownie, z datą.]
 
                     KONSEKWENCJE BRAKU ZAPŁATY
 

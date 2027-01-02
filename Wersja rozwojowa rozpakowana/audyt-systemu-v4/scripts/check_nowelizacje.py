@@ -110,7 +110,7 @@ def changes_after(tj_id: str, cache: Path) -> dict:
         out["base"] = tj_id
         out["original"] = True
         out["newer_tj"] = [r["id"] for r in refs.get("Inf. o tekście jednolitym", [])]
-        wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == tj_id}
+        wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == tj_id != k["poprawnie"]}
         for it in refs.get("Akty zmieniające", []):
             if it.get("id") and it["id"] not in wrong:
                 act = eli_json(it["id"], cache)
@@ -127,7 +127,10 @@ def changes_after(tj_id: str, cache: Path) -> dict:
     tj_refs = eli_json(tj_id + "/references", cache)
     base_refs = eli_json(base + "/references", cache)
     merged = GATE.merge_amendments(GATE.amendments_after(base_refs, legal), GATE.amendments_from_api(tj_refs), base_refs)
-    effective = {r["id"]: r.get("date") or "" for r in brefs.get("Akty zmieniające", [])}
+    # Data zmiany dla tego aktu: /references, a w nim brakującą uzupełniają metadane — ELI przez kilka dni po
+    # ogłoszeniu podaje powiązanie tylko w jednym z nich (2026/1801 → UNRF: 2027-10-01, nie ogólne 2027-01-01).
+    effective = {(r.get("act") or {}).get("ELI"): r.get("date") or "" for r in (base_refs or {}).get("Akty zmieniające") or []}
+    effective.update({r["id"]: r["date"] for r in brefs.get("Akty zmieniające", []) if r.get("date")})
     addr_to_eli = {}
     for it in (base_refs or {}).get("Akty zmieniające") or []:
         act = it.get("act") if isinstance(it, dict) and isinstance(it.get("act"), dict) else it
@@ -145,9 +148,11 @@ def changes_after(tj_id: str, cache: Path) -> dict:
     # Zmiany ogłoszone przed t.j. (w jego tekście jako brzmienie przyszłe, przypisy obwieszczenia), z datą
     # wejścia dla aktu: wywołujący wybiera te po dniu dzisiejszym (W-5: znacznik [OD …] mimo braku „po t.j.”).
     after = {c[0] for c in out["changes"]}
-    wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == base}
+    wrong = {k["zmieniajacy"] for k in KOREKTY if k["w_eli"] == base != k["poprawnie"]}
+    # Korekta samej daty (T53) dotyczy też zmian ujętych w t.j.: 2023/1904 → UOZ, wejście przesunięte przez 2026/1799.
+    daty = {k["zmieniajacy"]: k["data"] for k in KOREKTY if k["w_eli"] == base == k["poprawnie"]}
     for it in brefs.get("Akty zmieniające", []):
-        cid, date = it.get("id"), it.get("date") or ""
+        cid, date = it.get("id"), daty.get(it.get("id")) or it.get("date") or ""
         # date ≤ stan prawny t.j. = zmiana już obowiązująca w t.j. (nie przyszła) — bez pobierania metadanych.
         if cid and date > legal and cid not in after and cid not in wrong:
             act = eli_json(cid, cache)
@@ -517,7 +522,7 @@ def main() -> int:
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
                 if date > args.dzis:
-                    upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                    upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
             # W-5: zmiana z datą przyszłą ujęta już w t.j. (ogłoszona przed jego stanem prawnym) — w nagłówku
             # w wierszu aktu jako „przyszłe ujęte w t.j.: RRRR/poz [OD DATA: RRRR/poz] — jednostki” (METODYKA W-5).
             for cid, date, prom, title in info["future_in_tj"]:
@@ -531,7 +536,7 @@ def main() -> int:
                 elif not re.search(rf"\[OD {re.escape(date)}: {year_c}/{pos_c}\]", text):
                     found += 1
                     report(f"BEZ_ZNACZNIKA\t{rel}\t{tag} od {date}: brak [OD {date}: {tag}]")
-                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
             # Zakres z wiersza aktu; także dalsze etapy wejścia w życie (ELI podaje jedną datę na akt) i zmiany
             # aktu bez t.j. — z samych znaczników nagłówka.
             for zm in STAGE_RE.finditer(scope):
@@ -544,7 +549,7 @@ def main() -> int:
                     report(f"ELI_ERROR\t{rel}\t{cid}\t{exc}")
                     errors += 1
                     continue
-                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(str(rel))
+                upcoming.setdefault((date, cid, titles.setdefault(cid, title), tj_id), set()).add(rel.as_posix())
                 if zm.group(4):
                     scopes.setdefault((date, cid, tj_id), set()).add(zm.group(4).replace("*", "").strip().rstrip("."))
     if args.rejestr:

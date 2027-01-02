@@ -1,5 +1,24 @@
 # CHANGELOG — prawo-polskie-v2
 
+- 6.231 (2027-01-01): Sądy powszechne: urzędowy interfejs Portalu Orzeczeń jako pierwszy kanał (bez kodu z obrazka)
+- 6.230 (2027-01-01): Stan prawny na 1.01.2027: zmiany, które weszły w życie, opisane jako obowiązujące; nowe akty 2026/1804, 1809, 1814 z przepisami przejściowymi (ELI 2027-01-01)
+- 6.229 (2026-12-31): Konwencje wielostronne wiążące Polskę (70 aktów, adresy z ELI), ustawa o nabywaniu nieruchomości przez cudzoziemców, routing ostateczności i prawomocności decyzji
+- 6.228 (2026-12-31): Mapa aktów: Konwencja wiedeńska o prawie traktatów, Dz.U. 1990 nr 74 poz. 439 (ELI 2026-12-31)
+- 6.227 (2026-12-30): Przeglad ELI 2026-12-30: 2026/1785, 1790, 1791, 1797, 1799, 1801 (SIGIIF, CRBR, progi ESG, zabytki od 2028); UPol 2026/1781; daty zmian z obu zrodel ELI
+- 6.226 (2026-12-30): automatyczna aktualizacja numerów t.j. z ELI 2026-12-30: o Policji 2025/636 → 2026/1781 (sam numer t.j.; treść przepisów nie porównywana)
+- 6.225 (2026-12-29): Przegląd ELI 2026-12-29: 2026/846 (KKS), 2026/1669 (UKAS, PrBank) i 2026/1746 w mocy od 2026-12-26; 2026/1775 (KW, UWL, opłata skarbowa), 2026/1780 (PrEn), t.j. PrStow 2026/1772
+- 6.224 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 6.223 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+- 6.222 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+- 6.221 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
+- 6.220 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+- 6.219 (2026-12-27): Regulamin sklepu B2C: lista kompletności (zagrożenia, zamówienie, odstąpienie z pouczeniem i funkcją online, niezgodność, Konto, opinie i DSA, dostępność); ELI i EUR-Lex 2026-12-27
+- 6.218 (2026-12-27): Konektor ISAP/ELI: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący); nagłówek strony dwóch aktów („Poz. 824 i 825”) nie wchodzi w treść przepisu
+- 6.217 (2026-12-27): Odczyt Dz.U. z lat 2000–2011: wielkie litery Ł, Ż, Ń, Ć, Ź i osobne kodowanie formularzy wklejonych w akt (DU/2001/81), ten sam kod co w aplikacji; wyszukiwanie frazy mimo końca wiersza i łącznej pisowni „nie”
+- 6.216 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
+- 6.215 (2026-12-26): ZADANIA-UBOCZNE: zakres porównania KPC z ustawami zmieniającymi
+- 6.214 (2026-12-26): ISAP: własny artykuł ustawy ogłoszonej po t.j. o numerze pytanego przepisu nie jest jego zmianą (DU/2026/1003 a art. 109 KPC)
+- 6.213 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
 - 6.212 (2026-12-25): Łącznik EUR-Lex: ostrzeżenie o akcie uchylonym, który CELLAR oznacza jeszcze jako obowiązujący (dyrektywa 2008/48/WE od 20.11.2026, 85/374/EWG od 9.12.2026); tekst uchylonego aktu nie wychodzi bez ostrzeżenia
 - 6.211 (2026-12-25): Łącznik ISAP: indeks górny z druku PDF i uchylenie całego działu noweli (art. 576¹ k.c.); art. 385⁵ § 1¹ k.c. w audycie umów
 - 6.210 (2026-12-25): Nowe moduly: badania kliniczne (Dz.U. 2026 poz. 2) oraz egzamin osmoklasisty, matura i egzamin zawodowy; odsetki a wartosc przedmiotu sporu (art. 20 KPC); reforma farmaceutyczna UE 2026/2648 i 2026/2649; lacznik EUR-Lex: akt swiezo ogloszony nie jest uchylony, odczyt ze wszystkich kopii Cellar

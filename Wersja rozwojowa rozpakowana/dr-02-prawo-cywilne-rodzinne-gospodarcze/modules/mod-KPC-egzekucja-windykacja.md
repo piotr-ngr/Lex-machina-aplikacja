@@ -2,7 +2,7 @@
 
 **Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** KPC — t.j. Dz.U. 2026 poz. 468 | KSCU — t.j. Dz.U. 2025 poz. 1228 (zm. 2026/473 — art. 35 ust. 2, 36a, 96 ust. 1 pkt 8, w brzmieniu od 2026-07-08; 2026/1003 — art. 3 ust. 2 pkt 9, 32, od 2026-10-28; 2026/346 [OD 2028-09-30: 2026/346] — art. 52 ust. 2, 53 ust. 3: opłaty od wniosków przy wzorcach S24) | Ustawa o kosztach komorniczych (KosztKom, u.k.k.) — Dz.U. 2024 poz. 377 t.j. | Ustawa o komornikach sądowych (KomSad) — Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3) t.j. | ✅ ELI 2026-08-25
+**Źródło weryfikacji:** KPC — t.j. Dz.U. 2026 poz. 468 | KSCU — t.j. Dz.U. 2025 poz. 1228 (zm. 2026/473 — art. 35 ust. 2, 36a, 96 ust. 1 pkt 8, w brzmieniu od 2026-07-08; 2026/1003 — art. 3 ust. 2 pkt 9, 32, od 2026-10-28; 2026/346 [OD 2028-09-30: 2026/346] — art. 52 ust. 2, 53 ust. 3: opłaty od wniosków przy wzorcach S24) | Ustawa o kosztach komorniczych (KosztKom, u.k.k.) — Dz.U. 2024 poz. 377 t.j. | Ustawa o komornikach sądowych (KomSad) — Dz.U. 2026 poz. 881 (przyszłe ujęte w t.j.: 2026/26 od 2027-01-01 — art. 19 ust. 1 pkt 1, art. 26, art. 97 ust. 2, art. 141, art. 144 ust. 1 pkt 3) t.j. | ✅ ELI 2026-08-25
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 **⚠️ Nowelizacja KPC:** Dz.U. 2025 poz. 1172 — wejście w życie 01.03.2026; weryfikuj aktualne przepisy.
@@ -433,6 +433,19 @@ Mediacja (art. 183¹ i n. KPC):
 3. Rozważ zabezpieczenie jeśli ryzyko ucieczki majątku.
 4. Złóż wniosek egzekucyjny jednocześnie z kilkoma sposobami egzekucji.
 5. Przy braku majątku → rozważ skargę pauliańską (art. 527 KC), a gdy dłużnikiem jest sp. z o.o. i egzekucja bezskuteczna — odpowiedzialność członków zarządu (art. 299 KSH); spółka osobowa — klauzula przeciwko wspólnikowi (art. 778¹ KPC).
+
+### Pozwany z nakazem zapłaty w postępowaniu upominawczym (sprzeciw)
+
+Termin, tryb i wyjątki dla EPU → `view JUR:pisma-proste-spa-sprzeciw`. W treści sprzeciwu:
+
+1. Zakres zaskarżenia i zarzuty (art. 480³ § 2 KPC); data doręczenia i zachowanie terminu.
+2. Powód-przedsiębiorca przeciwko konsumentowi: ma powołać wszystkie twierdzenia i dowody w pozwie (art. 458¹⁵ § 1 KPC), a spóźnione podlegają pominięciu, chyba że uprawdopodobni, że nie mógł ich powołać wcześniej albo że potrzeba wynikła później (§ 4). Pozwany konsument wnosi o pominięcie takich dowodów, zwłaszcza gdy przy pozwie brakuje umowy, wykazu wierzytelności albo dowodu wymagalności.
+3. Przedawnienie: daty końca każdego terminu, który wchodzi w grę (także krótszego, z uzasadnieniem kwalifikacji umowy), osobno dla każdej raty; początek biegu (art. 120 § 1 KC). Wobec konsumenta skutek wynika z ustawy (art. 117 § 2¹ KC): napisz, że sąd uwzględnia go bez zarzutu.
+4. Przed zarzutem o próbie polubownej sprawdź art. 458¹⁶ KPC (koszty przy zaniechaniu próby przez przedsiębiorcę).
+5. Na wniosek strony sąd stwierdza postanowieniem utratę mocy nakazu (art. 505 § 3 KPC); sama utrata mocy następuje z ustawy (§ 2). Wystarczy wniosek, bez osobnego wywodu.
+6. Powód z przelewu: wierzytelność stwierdzona pismem wymaga przelewu stwierdzonego pismem (art. 511 KC); niepodpisany wyciąg albo brak wykazu tego nie dowodzi.
+7. Rat, których klient nie zapłacił, nie wyróżniaj osobnym punktem pisma: chronią je zarzuty obejmujące całość, a słabość opisz tylko w części roboczej.
+8. Strona bez pełnomocnika: żądanie rozprawy także w jej nieobecności (art. 209 KPC).
 
 ### Perspektywa dłużnika
 

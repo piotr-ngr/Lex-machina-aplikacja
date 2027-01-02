@@ -1,5 +1,16 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.57 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 2.56 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+- 2.55 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+- 2.54 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
+- 2.53 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+- 2.52 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+- 2.51 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
+- 2.50 (2026-12-27): Reklamacja bez odpowiedzi lub po odmowie jako osobny wariant (pismo nie otwiera nowego terminu, daty kalendarzowe, najmocniejszy argument na początku); wypowiedzenie z powodu zaległości: próg wykazany już w dniu uprzedzenia
+- 2.49 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
+- 2.48 (2026-12-27): Wezwanie: odpowiedź na każdy powód zwłoki podany przez dłużnika, kontrola numeru rachunku
+- 2.47 (2026-12-27): Korekta i pisanie umowy jako osobne ścieżki; pismo proste oddzielone od części roboczej
 - 2.46 (2026-12-24): Pełny przegląd przepisów z ELI (moduły, mapy, routing, dobór prawa)
 - 2.45 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
 - 2.44 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)

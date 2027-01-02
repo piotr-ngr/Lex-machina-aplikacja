@@ -9,6 +9,8 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Sprzeciw, zarzuty od nakazu zapłaty”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 493 § 1 KPC** — zarzuty od nakazu zapłaty (przepis mówi, ŻE przysługują; terminu NIE zawiera)
@@ -43,7 +45,7 @@ od pozwanego konsumenta **nie więcej niż 750 zł** (art. 19 ust. 4 KSCU).*
 
 ```
 □ Imię i nazwisko / firma pozwanego (wnoszącego zarzuty)
-□ Adres pozwanego + PESEL lub NIP
+□ Adres pozwanego (firma: + NIP)
 □ Nazwa sądu i wydział
 □ Sygnatura nakazu zapłaty
 □ Data doręczenia nakazu (wyznacza termin: miesiąc na terytorium UE, w tym w Polsce; 3 miesiące poza UE)
@@ -83,7 +85,7 @@ Weryfikuj w aktualnej wersji KSCU na ELI (RZĄD 1).
 
 [Imię i nazwisko / Nazwa firmy Pozwanego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]

@@ -1,13 +1,19 @@
 ---
 name: prawo-rwandyjskie
-version: "1.4"
+version: "1.10"
 type: domain-router
 description: "Fasada routingu prawa Rwandy: wybiera jedną z dziedzin RW-01–RW-16 i przekazuje sprawę do jej modułów; źródło: Official Gazette (amategeko.gov.rw)."
 dependencies:
   requires:
     - shared
 changelog: |
-  Wersja bieżąca: 1.4 (2026-12-24): klucze `JUR:kwalifikator-karny` (rw-03) i `JUR:kontroler-kompletnosci`
+  Wersja bieżąca: 1.10 (2026-12-30): Rwanda: klucz pisma-zadania-uboczne (lista żądań w pozwie o zapłatę); korekta: odsetki należą się także bez stopy w umowie (UM art. 144, RCOMA 0148/11/CS); wyszukiwarka adwokatów czytana po nazwisku
+  1.9 (2026-12-30): Sekcja „Kwoty ogłaszane okresowo” w odpowiedniku rwandyjskim (NIE DOTYCZY)
+  1.8 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+  1.7 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+  1.6 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
+  1.5 (2026-12-27): najem komercyjny w interesie wynajmującego (sekcja NK-4)
+  Poprzednio: 1.4 (2026-12-24): klucze `JUR:kwalifikator-karny` (rw-03) i `JUR:kontroler-kompletnosci`
   Poprzednio: 1.3 (2026-12-24): pełne rzędy źródeł i kolejność E-1…E-5, serwisy z komentarzami, okno źródła dla serwisów za weryfikacją, nowsze dokumenty, zawody zaufania publicznego, dostawca semantyki, droga do danych spółki
   Poprzednio: 1.2 (2026-12-23): wykaz świąt, rozbieżność w liczeniu dni, źródła celne RRA, dostawca bazy sądów
   Poprzednio: 1.1 (2026-12-23): moduły `krajowe/` dla narzędzi wykonawczych (umowy, pisma, dowody, orzecznictwo, obliczenia); 174 klucze `JUR:`

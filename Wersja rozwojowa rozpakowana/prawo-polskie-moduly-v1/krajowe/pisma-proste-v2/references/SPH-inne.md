@@ -18,6 +18,8 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o zwolnienie od kosztów”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 102 ust. 1 KSCU** — zwolnienie od kosztów na wniosek osoby fizycznej
@@ -33,7 +35,7 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko wnioskodawcy, adres, PESEL
+□ Imię i nazwisko wnioskodawcy, adres; PESEL lub NIP tylko, gdy to pierwsze pismo w sprawie (art. 126 § 2 pkt 2 KPC)
 □ Nazwa sądu i wydział, sygnatura sprawy (jeśli postępowanie w toku)
 □ Zakres wniosku: całkowite / częściowe zwolnienie
 □ Dochód miesięczny netto (wnioskodawca i osoby wspólnie zamieszkałe)
@@ -52,7 +54,7 @@ dla utrzymania siebie i rodziny (art. 102 ust. 1 KSCU).*
 
 [Imię i nazwisko Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX]
+[PESEL: XXXXXXXXXXX — tylko w pierwszym piśmie w sprawie]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -131,6 +133,8 @@ i chce go przywrócić (art. 168 KPC).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o przywrócenie terminu”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 168 §1 KPC** — przesłanki przywrócenia terminu (brak winy strony)
@@ -140,6 +144,8 @@ i chce go przywrócić (art. 168 KPC).*
 - **art. 169 §3 KPC** — obowiązek jednoczesnego dokonania czynności procesowej
 - **art. 169 §4 KPC** — po roku od uchybionego terminu tylko w wypadkach wyjątkowych
 - **art. 171 KPC** — odrzucenie wniosku spóźnionego lub niedopuszczalnego
+- **art. 172 KPC** — wniosek nie wstrzymuje postępowania ani wykonania orzeczenia; sąd może je
+  jednak wstrzymać stosownie do okoliczności
 
 > ⚠ Termin 7-dniowy liczy się od ustania przeszkody, nie od jej zaistnienia.
 > Weryfikuj przepisy na ELI (RZĄD 1).
@@ -149,7 +155,7 @@ i chce go przywrócić (art. 168 KPC).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko wnioskodawcy, adres, PESEL lub NIP
+□ Imię i nazwisko wnioskodawcy, adres (firma: + NIP)
 □ Nazwa sądu, wydział, sygnatura sprawy
 □ Czynność procesowa, której termin uchybiono (np. wniosek o uzasadnienie,
   sprzeciw, apelacja)
@@ -185,7 +191,7 @@ i chce go przywrócić (art. 168 KPC).*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -203,9 +209,15 @@ Na podstawie art. 168 §1 KPC w zw. z art. 169 §1 KPC wnoszę o:
    sprzeciwu od nakazu zapłaty / złożenia wniosku o sporządzenie
    uzasadnienia wyroku] w sprawie sygn. akt [sygnatura].
 
-2. Jednocześnie — zgodnie z art. 169 §3 KPC — dokonuję uchybionej
-   czynności poprzez złożenie [sprzeciwu / wniosku / innego pisma]
-   w załączeniu.
+   [Gdy doręczenie było wadliwe albo termin jest sporny — punkt 1 brzmi:
+   „uznanie, że czynność została dokonana w terminie, ponieważ [powód], a na wypadek
+   przyjęcia przez Sąd, że termin upłynął — przywrócenie terminu do …”.]
+
+2. [Gdy orzeczenie jest albo może być wykonywane:] wstrzymanie wykonania [orzeczenia]
+   do czasu rozpoznania wniosku (art. 172 KPC).
+
+Jednocześnie — zgodnie z art. 169 §3 KPC — dokonuję uchybionej czynności: [sprzeciw /
+wniosek / inne pismo] składam w załączeniu.
 
                        UZASADNIENIE
 
@@ -218,6 +230,9 @@ uniemożliwiła dokonanie czynności, kiedy ustała. Krótko i rzeczowo.]
 
 Przeszkoda ustała w dniu [data ustania przeszkody]. Niniejszy wniosek
 złożony jest w terminie 7 dni od ustania przeszkody (art. 169 §1 KPC).
+
+Okoliczności te uprawdopodabniam (art. 169 §2 KPC): [dokument — co z niego wynika];
+[gdy brak dokumentu na dany fakt — własne oświadczenie wnioskodawcy złożone w tym piśmie].
 
 Wniosek o przywrócenie terminu nie podlega opłacie sądowej.
 
@@ -237,6 +252,10 @@ Załączniki:
 
 - **Obowiązek jednoczesności:** bez dokonania uchybionej czynności (załącznik)
   wniosek nie spełnia wymogu z art. 169 §3 KPC i nie będzie skuteczny.
+- **Uprawdopodobnienie:** przy każdym fakcie (powstanie przeszkody, niemożność działania, także przez
+  inną osobę, dzień ustania) wskaż, czym go uprawdopodabniasz. Dowodów i świadków, których nie ma
+  w danych od użytkownika, nie przedstawiaj jako istniejących lub już zgłoszonych — brak wypisz
+  w części roboczej.
 - Sąd orzeka o wniosku **postanowieniem** — może wydać je niejawnie
   (bez rozprawy) lub na posiedzeniu.
 - Odmowa przywrócenia (oddalenie wniosku) → **brak samodzielnego zażalenia**: tego postanowienia
@@ -258,6 +277,8 @@ zakończonej sprawy sądowej (art. 9 §1 KPC).*
 *Brak opłaty sądowej.*
 
 ---
+
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Wniosek o wgląd do akt, odpisy”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
 
 ## PODSTAWA PRAWNA
 
@@ -289,7 +310,7 @@ zakończonej sprawy sądowej (art. 9 §1 KPC).*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -341,6 +362,8 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Doręczenie przez komornika”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 139¹ §1 KPC** — po bezskutecznym powtórnym zawiadomieniu pozwanego będącego
@@ -359,7 +382,7 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Dane wnioskodawcy (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wnioskodawcy (imię i nazwisko / firma, adres, NIP firmy)
 □ Sygnatura sprawy
 □ Opis bezskutecznego doręczenia (daty awizo, nazwa sądu, pismo)
 □ Znany adres pozwanego (aktualny lub ostatni znany)
@@ -376,7 +399,7 @@ komornika (art. 139¹ KPC) jest warunkiem skuteczności doręczenia.*
 
 [Imię i nazwisko / Nazwa firmy Wnioskodawcy]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         Komornik Sądowy przy Sądzie Rejonowym
                         w [miejscowość] [imię i nazwisko]
@@ -451,6 +474,8 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 
 ---
 
+**Wymogi formalne (bramka przed wydaniem):** `JUR:wymogi-formalne-pism`, wiersz „Skarga na orzeczenie referendarza”. Każdy element z wiersza ma wartość albo `⬛ [UZUPEŁNIJ: …]`; brak wpisz do raportu.
+
 ## PODSTAWA PRAWNA
 
 - **art. 398²² §1 KPC** — skarga na orzeczenie referendarza sądowego
@@ -470,7 +495,7 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 ## DANE WYMAGANE (z M2-intake.md)
 
 ```
-□ Imię i nazwisko / firma skarżącego (strona wnosząca skargę), adres, PESEL/NIP
+□ Imię i nazwisko / firma skarżącego (strona wnosząca skargę), adres (firma: + NIP)
 □ Nazwa sądu, wydział, sygnatura sprawy
 □ Rodzaj orzeczenia referendarza (postanowienie o kosztach / inne postanowienie / zarządzenie)
 □ Data doręczenia orzeczenia (wyznacza termin 7-dniowy)
@@ -487,7 +512,7 @@ w terminie z art. 480² §2 KPC (SPA-sprzeciw.md).*
 
 [Imię i nazwisko / Nazwa firmy Skarżącego]
 [Adres]
-[PESEL: XXXXXXXXXXX / NIP: XXX-XXX-XX-XX]
+[firma: NIP: XXX-XXX-XX-XX]
 
                         [Nazwa Sądu]
                         [Wydział]
@@ -609,20 +634,27 @@ Każdy z tych elementów jest obowiązkowy w tym typie pisma.
                                                         [Wydział ... (Cywilny/Gospodarczy/Pracy)]
                                                         [adres sądu]
 
-Powód:     [imię i nazwisko / nazwa]
-           [adres zamieszkania / siedziby]
-           [PESEL / NIP / KRS]
-Pozwany:   [imię i nazwisko / nazwa]
-           [adres]
-           [identyfikator, jeżeli znany]
-           reprezentowany przez: [adw./r.pr. imię i nazwisko], nr wpisu na listę: [...]
-           [adres kancelarii, adres do doręczeń elektronicznych]
+                                                        Uczestniczka: / Pozwany: / Powód:
+                                                        [imię (imiona) i nazwisko / nazwa]
+                                                        [adres zamieszkania / siedziby]
+                                                        [rola rodzinna, gdy istotna: matka i przedstawicielka
+                                                        ustawowa małoletniej]
+                                                        reprezentowana przez: [adw./r.pr. imię i nazwisko]
+                                                        nr wpisu na listę: [...]
+                                                        [adres kancelarii]
 
-Przedmiot sporu: [np. zapłata]          Wartość przedmiotu sporu: [kwota] zł
+                                                        Uczestniczka: (każda dalsza strona osobno)
+                                                        małoletnia [imiona i nazwisko]
+                                                        [adres]
+
+                                                        Powód: / Wnioskodawca: / Zawiadamiający:
+                                                        [imię i nazwisko / nazwa], [adres]
+                                                        [PESEL / NIP / KRS – tylko powód albo wnioskodawca]
 
 Sygn. akt: [sygnatura]
+w sprawie o [przedmiot sprawy]          [Wartość przedmiotu sporu: ... zł, gdy dotyczy]
 
-                         ZGŁOSZENIE SIĘ PEŁNOMOCNIKA
+                         ZGŁOSZENIE UDZIAŁU PEŁNOMOCNIKA W SPRAWIE
 
 Działając w imieniu [pozwanego / powoda / uczestnika] [imię i nazwisko / nazwa], na podstawie
 pełnomocnictwa, które załączam, zgłaszam swój udział w sprawie jako pełnomocnik [strony] i wnoszę
@@ -648,8 +680,9 @@ z rolą; „reprezentowany przez” tylko pod stroną, którą pełnomocnik repr
 ```
 SPP-GATE
 □ sąd i wydział zgodne z pismem sądu (nie z opisu użytkownika)
-□ blok stron: każda strona z rolą, adresem i identyfikatorem (§ 1 pkt 2, § 2 pkt 1–3)
-□ pełnomocnik: dane, adres (§ 2 pkt 1¹), nr wpisu na listę (§ 3)
+□ blok stron: KAŻDA osoba, także małoletni, z rolą, imionami jak w aktach i adresem (§ 1 pkt 2, § 2 pkt 1)
+□ PESEL/NIP/KRS tylko powoda lub wnioskodawcy (§ 2 pkt 2–3); sprawa z urzędu i uczestnik – nie podawaj
+□ pełnomocnik w bloku stron (nie tylko w stopce): dane, adres (§ 2 pkt 1¹), nr wpisu na listę (§ 3)
 □ przedmiot sporu (§ 2) i sygnatura akt (§ 2¹)
 □ pełnomocnictwo + odpis dla strony przeciwnej (§ 3, art. 89 § 1); opłata skarbowa
 □ podpis i lista załączników zgodna z dołączonymi (§ 1 pkt 6–7, § 1¹)

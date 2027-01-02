@@ -1,5 +1,15 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.79 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 1.78 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+- 1.77 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
+- 1.76 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
+- 1.75 (2026-12-27): Regulamin sklepu: lista kompletności § 1a przed oddaniem, pouczenie i formularz odstąpienia jako załączniki
+- 1.74 (2026-12-27): Najem w interesie wynajmującego: przeliczenie kary dziennej na czynsz, próg zaległości, zasady usunięcia nakładów
+- 1.73 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
+- 1.72 (2026-12-27): Kontrola gotowego tekstu: limit kar a kara za odstąpienie, odbiór przed kolejnym etapem, serwis w godzinach pracy klienta; moduł IT: lista ochrony zamawiającego (SD-5); najem: kaucja a waloryzacja, bez ograniczania roszczeń wynajmującego
+- 1.71 (2026-12-27): Notatka i wykaz zmian językiem klienta; bez ustępstw z własnej inicjatywy w pierwszej wersji; najem komercyjny: lista ochrony wynajmującego
+- 1.70 (2026-12-27): Osobne ścieżki: korekta umowy i pisanie umowy (workflows/korekta-umowy.md, generator-umowy.md KROK 6); kontrola końcowa AU-POST przed AU-STRIP, żeby jej poprawki weszły do tekstu i pliku
 - 1.69 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
 - 1.68 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
 - 1.67 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań

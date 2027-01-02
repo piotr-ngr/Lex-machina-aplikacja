@@ -9,7 +9,7 @@
 Przed napisaniem pisma:
 1. Zidentyfikuj typ pisma → wybierz szablon SZ1–SZ8
 2. Jeśli brakuje danych → zapytaj max. 3 pytaniami:
-   - Pełne dane strony powodowej i pozwanej (imię, nazwisko/nazwa, adres, PESEL/NIP)
+   - Pełne dane strony powodowej i pozwanej (imię, nazwisko/nazwa, adres, NIP lub KRS; PESEL wnoszącego tylko w pierwszym piśmie w sprawie: `JUR:shared-walidacja-wymogi-kpc`)
    - Sygnatura akt (jeśli sprawa w toku)
    - Wartość przedmiotu sporu (jeśli pismo majątkowe)
 3. Sprawdź właściwość sądu (SR/SO + miejscowość)
@@ -48,13 +48,13 @@ Sygn. akt: [sygnatura lub „—" jeśli nowe postępowanie]
 Powód / Wnioskodawca / Oskarżyciel prywatny / Zawiadamiający:
 [Imię Nazwisko / Pełna nazwa]
 [Adres zamieszkania / siedziby]
-[PESEL / NIP / KRS / REGON]
+[NIP / KRS / REGON; PESEL osoby fizycznej tylko w pierwszym piśmie wszczynającym sprawę albo gdy żąda go przepis szczególny]
 [Pełnomocnik: dane — jeśli dotyczy]
 
 Pozwany / Uczestnik / Oskarżony / Podejrzany:
 [Imię Nazwisko / Pełna nazwa]
 [Adres]
-[PESEL / NIP / KRS — jeśli znane]
+[NIP / KRS — jeśli znane; PESEL tylko, gdy wymaga go przepis]
 ```
 
 ---
@@ -295,9 +295,7 @@ Każda teza główna w uzasadnieniu MUSI być numerowana i wytłuszczona na pocz
 
 [Blok 7-elementowy wg MOD-BUDOWA-ARGUMENTU]
 
-Na dowód:
-  Dowód 1. ...  na okoliczność: ...
-  Dowód 2. ...  na okoliczność: ...
+[Dowód w nawiasie przy fakcie, który wykazuje: zał. nr, str./§ — PNP-16]
 
 **2. [Kolejna teza].** [...]
 [...]
@@ -313,33 +311,14 @@ to [alternatywna podstawa prawna lub kwalifikacja] prowadzi do tożsamego
 skutku prawnego, bowiem [argumentacja alternatywna].
 ```
 
-### SZ-ARCH-3: Sekcja TEZY DOWODOWE na końcu pisma (obowiązkowa)
+### SZ-ARCH-3: Jeden wykaz WNIOSKI DOWODOWE (obowiązkowy)
 
-Po uzasadnieniu, przed podpisem:
+Format: MOD-DOWODY D10. Jedna pozycja na dowód: dowód z numerem załącznika | fakty | część uzasadnienia. Klasa dowodu, skutek
+i koszt odpowiedzi to ustalenia robocze; nie wchodzą do pisma.
 
-```
-══════════════════════════════════════════════════════
-TEZY DOWODOWE I WSKAZANIE DOWODÓW
-
-Teza 1: [Treść — jedno zdanie]
-Podstawa: art. X § Y [ustawa] (Dz. U. z RRRR r. poz. N) — zapis: JUR:format-cytowania
-Klasyfikacja: A / B / C / D
-Dowody:
-  • [Nazwa dowodu] (str. X akt / zał. nr Y)
-    na okoliczność: [co wykazuje]
-  • [Kolejny dowód]
-    na okoliczność: [...]
-Skutek prawny: [co Sąd winien ustalić/zasądzić]
-Koszt odpowiedzi: [co musi złożyć/wykazać pozwany]
-
-Teza 2: [...]
-[...]
-══════════════════════════════════════════════════════
-```
-
-⛔ ZAKAZ: brak sekcji TEZY DOWODOWE = ⬛ LUKA krytyczna — nie generuj .docx.
-⛔ ZAKAZ: teza bez podstawy prawnej = twierdzenie poziom D.
-⛔ ZAKAZ: dowód bez "na okoliczność" = dowód nieaktywny procesowo.
+⛔ ZAKAZ: brak wykazu dowodów = ⬛ LUKA krytyczna — nie generuj .docx.
+⛔ ZAKAZ: teza bez podstawy prawnej w uzasadnieniu = twierdzenie poziom D.
+⛔ ZAKAZ: dowód bez wskazanych faktów = dowód nieaktywny procesowo.
 
 ### SZ-ARCH-4: Wywołanie modułów do W2
 

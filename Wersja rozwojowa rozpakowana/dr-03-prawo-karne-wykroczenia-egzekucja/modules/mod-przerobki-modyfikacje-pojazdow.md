@@ -1,9 +1,9 @@
 # Przeróbki i modyfikacje pojazdów — dopuszczalne zmiany, homologacja,
 
-**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (zm. po t.j.: 2026/1775 [OD 2027-01-07: 2026/1775] — art. 60¹ § 4 pkt 2, 2a, 3 (uchylone)).
 **Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-29 (nowelizacje po t.j. — W-2/W-4–W-6: KW — 2026/1775; wcześniej 2026-11-14: W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-29 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 v1.1.0 (dodany 2026-08-04, rozbudowany o motocykle i tachografy tego samego dnia — na żądanie użytkownika)
 v1.0.0 (dodany 2026-08-04, na żądanie użytkownika)
 
@@ -19,7 +19,7 @@ nowelizacjami, ostatnio: Dz.U. 2026 poz. 982; poz. 1466 od 21.11.2026
 (art. 135, 135a — zatrzymanie prawa jazdy, bez wpływu na przeróbki);
 poz. 1646 od 23.12.2026 (m.in. art. 66a ust. 2: decyzję o nadaniu cech
 identyfikacyjnych wydaje starosta albo organy z art. 73 ust. 3 i 3b —
-dla zwykłego właściciela nadal starosta). Przyszłe: poz. 875 od 1.01.2027
+dla zwykłego właściciela nadal starosta). Poz. 875 w mocy od 1.01.2027
 (art. 53), Dz.U. 2025 poz. 1734 od 18.01.2027, Dz.U. 2026 poz. 1073
 od 11.05.2027 (art. 80b, 80ba). To NOWELIZACJE, nie nowy t.j.
 ✅ VER: isap.sejm.gov.pl, przepisy.gofin.pl (skorowidz pełnej listy zmian),

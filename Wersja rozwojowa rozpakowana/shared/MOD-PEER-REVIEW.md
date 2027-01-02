@@ -118,7 +118,7 @@ RT-1 Stacja strony: brakujące przesłanki, fakty bez dowodu, dowody bez tezy.
 RT-2 Stacja przeciwnika: najmocniejsza obrona z akt; czy pisma strony ją rozbrajają (TAK / CZĘŚCIOWO / NIE).
 RT-3 Rejestr atrybucji (R-8, R-10…R-12) — jak PP-1.
 RT-4 Prognoza dowodowa: ciężar dowodu, dowód, ocena organu, skutek niedopuszczenia.
-RT-5 Celowość: 5–7 przyczyn przegranej (także z urzędu), nieużyte atuty (R-2), najwyżej 6 poprawek według
+RT-5 Celowość: przyczyny przegranej (także z urzędu; najwyżej 7, bez dopełniania listy, R-21), nieużyte atuty (R-2), najwyżej 6 poprawek według
      wpływu (brzmienie, miejsce, uzasadnienie, R-2, budżet stron R-5), czego nie ruszać.
 RT-6 Interes strony i spójność: żądania z W1, czego strona nie chce ujawniać, zgodność z jej wcześniejszymi
      pismami i zeznaniami, oś pisma w trzech zdaniach, przyznania niekorzystne (także ukryte), zdania, które
@@ -148,7 +148,7 @@ PP-5 Szkic odpowiedzi w stylu przeciwnika z PP-0 (5–8 akapitów) i najwyżej 1
 PP-6 Słabości przeciwnika z jego praktyki (art. 210 § 2 i 230 k.p.c., sprzeczności, przemilczenia) — dla strony.
 PP-7 Czego przeciwnik nie odeprze (3–5 punktów z cytatem). PP-8 Odbiór autora i jak przeciwnik go wykorzysta.
 
-### 3.4 Reguły wspólne R-1…R-17 (F-245, F-246, F-247, F-249)
+### 3.4 Reguły wspólne R-1…R-24 (F-245, F-246, F-247, F-249)
 
 Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie z zakresu prawa pracy (dwie rundy recenzji):
 
@@ -171,6 +171,13 @@ Każda reguła odpowiada błędowi zmierzonemu w teście na rzeczywistej sprawie
 | R-15 | OCR gubi przeczenia i marginesy: zaprzeczenie lub przyznanie, na którym opiera się atrybucja, sprawdź na skanie. | Dossier (test §7): w pismach z 3.12 OCR zgubił „nie” w „nie zaprzeczają”. |
 | R-16 | Komunikacja pozaprocesowa strony (e-maile, SMS, skargi do przeciwnika, jego pełnomocników, organów) jest materiałem przeciwnika: każda rola dostaje ją na wejściu (5) i ocenia, czy pismo ją neutralizuje; przeciwnik modeluje jej realne użycie (PP-3). | Przeciwnik w sprawie pracy dołączył e-mail strony do pełnomocników jako dowód przeciwko niej; recenzenci nie dostawali komunikacji strony (test wsteczny §7). |
 | R-17 | Wejście każdej roli = manifest AA-6 z MOD-AUDYT-AKT (komplet pism i komunikacji strony, pisma przeciwnika, dokumenty z uzupełnionych luk). Dokument spoza manifestu tylko z zapisanym powodem; brak manifestu = recenzja na niepełnym wejściu, werdykt co najwyżej PEER-UWAGI. | Recenzenci w sprawie pracy nie dostali wezwania strony z 15.05.2025 ani jej pisma z 27.10.2026; późne ustalenia wychodziły po kolejnych rundach (F-249). |
+| R-18 | Kompletność żądań: sędzia i red team przechodzą listę ET-2K (`JUR:pisma-zadania-uboczne`); żądanie uboczne albo wniosek, którego przesłanki wynikają z akt, a pismo go nie zgłasza = uwaga ISTOTNA z kwotą i podstawą. Zbędne puste pole ⬛ (bez wpływu na roszczenie i wymogi formalne) = uwaga do usunięcia. | Ten sam pozew raz z odsetkami i rekompensatą, raz bez nich (pomiar 2026-12-26). |
+| R-19 | Spójność wewnętrzna: każda liczba, data, liczba dni i numer załącznika występujące w piśmie więcej niż raz są takie same w petitum, uzasadnieniu, tabelach i wykazie dowodów. | „14 dni” w tabeli i „13 dni” w uzasadnieniu tego samego pozwu. |
+| R-20 | Poprawka nie szkodzi stronie: propozycja nie dokłada do żądania kolejnego warunku ani wariantu kwoty, nie wpisuje do pisma, co odpadnie przy przegranej, i nie podpowiada przeciwnikowi, jak naprawić jego błąd. Takie ustalenie to ryzyko do uwag dla użytkownika. Pismo, które już tak robi = uwaga ISTOTNA z krótszym brzmieniem. | Po drugiej rundzie recenzji pozew miał trzypiętrowe żądanie wyroku częściowego i zdanie „nie należy się…” o własnym roszczeniu; ślepa ocena spadła (pomiar 2026-12-27). |
+| R-21 | Uwaga to wada ze skutkiem: przy każdej podaj cytat z pisma, wagę i to, co z niej wyniknie w sprawie (wezwanie, oddalenie, argument przeciwnika). Inny równie dobry sposób napisania tego samego nie jest uwagą. Liczby uwag nie dopełniaj: limit jest górny, zero to dopuszczalny wynik. Znaczniki etapu (WERYFIKACJA W3, pole ⬛ konieczne formalnie, brak podpisu projektu) nie są wadą. | Sędziowie z poleceniem „do 6 wad” dopełniali listę uwagami bez skutku i odejmowali punkty za prawidłowe znaczniki (pomiar 2026-12-27). |
+| R-22 | Zarzut oparty na przepisie, którego nie ma w piśmie: najpierw odczytaj przepis w źródle urzędowym na dzień przeglądu. Uchylony, nieistniejący albo nieodczytany = zarzutu nie stawiasz; możesz wpisać „DO SPRAWDZENIA” bez wagi. | Dwie recenzje wytknęły czterem pozwom brak oświadczenia wymaganego przez uchylony przepis (pomiar 2026-12-27). |
+| R-23 | Kontrola własnych uwag przed oddaniem raportu: do każdej wróć do pisma i akt; usuń tę, którą pismo rozwiązuje w innym miejscu, która powtarza wcześniejszą albo jest niezgodna z aktami. | Druga instancja oddaliła 9 z 81 zarzutów jako rozwiązane w innym miejscu pisma albo kwestię stylu (pomiar 2026-12-27). |
+| R-24 | Zarzut, że pismo nie żąda świadczenia albo nie korzysta z przepisu: najpierw sprawdź każdą przesłankę tego przepisu na faktach sprawy. Przy żądaniu ewentualnym sprawdzasz ją przy jego założeniu razem z tym, co musi być prawdą, żeby sąd to założenie przyjął; założenie może przesłankę wykluczać. Niespełniona = zarzutu nie ma. | Dwóch z trzech sędziów żądało w wariancie ewentualnym odsetek, których wierzyciel w tym wariancie nie ma; po dodaniu reguły 12 takich zarzutów → 0 (pomiar 2027-01-01). |
 
 ---
 
@@ -275,6 +282,12 @@ PA-7 Skrót (także na prośbę o mniejszą liczbę stron): przed usunięciem cy
 PA-8 Każda poprawka z uwag, zanim trafi do użytkownika: KM-9 (`shared/tools/kontrola_poprawki.py
      poprawka`, 0 BŁĘDÓW – powtórzenie w akapicie, podmioty spoza zdania i akapitów powiązanych);
      wersja minimalna recenzenta ma pierwszeństwo. Zestaw zmian: KM-8 (ślepy test, `slepota` PASS).
+PA-9 „Nie wpływa na wynik” nie jest powodem odrzucenia. Uwagę o powtórzeniu wprowadź, jeśli nie ginie dowód,
+     cytat z dokumentu ani argument. Uwagę zgłoszoną przez co najmniej dwie role odrzuć tylko z dowodem z akt albo z przepisu.
+PA-10 Poprawka nie dodaje pustego pola ⬛ (MOD-FAKTY, test potrzeby) ani tezy mocniejszej niż źródło.
+PA-11 Po wprowadzeniu uwag porównaj wersję z tekstem, który czytali recenzenci. Zmieniona liczba, data, żądanie,
+     podstawa albo treść akapitu = druga runda (§5) na ostatecznym tekście. Po drugiej rundzie tylko poprawki
+     punktowe, bez nowych liczb, przepisów i orzeczeń spoza pisma, akt i raportów. W aplikacji robi to sama aplikacja.
 Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu drugiego protokołu.
 Luka źródłowa F-245: skrót do limitu stron usunął kluczowy cytat przeciwnika z zestawienia
 podwójnej miary; użytkownik musiał to wychwycić sam.

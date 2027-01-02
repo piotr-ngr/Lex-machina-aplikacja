@@ -1,5 +1,23 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.93 (2027-01-01): PNP-20 i PNP-18 e): wszystkie fakty z akt w macierzy, sprzeczności między dokumentami, fakty przypisane do żądań, kwota ocenna uzasadniona liczbą dni i datami
+- 5.92 (2027-01-01): PNP-3: stanowisko ewentualne obowiązkowe, gdy od spornej tezy zależy kwota
+- 5.91 (2027-01-01): PNP-19: fakty do rozliczenia (zastrzeżenie, przyznanie, odmowa, zaniechanie): wykorzystać, ujawnić i odeprzeć albo świadomie pominąć; odmowa mediacji we wniosku o koszty
+- 5.90 (2027-01-01): PNP-17 i PNP-18: dowody, o których akta tylko wspominają, oraz wnioski pierwszego pisma i trybu (wysłuchanie na rozprawie, biegły w postępowaniu uproszczonym, opinia prywatna, świadek czynności)
+- 5.89 (2027-01-01): R-24: zarzut niezgłoszonego świadczenia dopiero po sprawdzeniu przesłanek, w żądaniu ewentualnym przy jego założeniu; próba: 12 fałszywych zarzutów → 0
+- 5.88 (2027-01-01): Jeden wykaz wniosków dowodowych zamiast tez powtarzanych na końcu pisma (PNP-16); wyrok częściowy tylko przy dłuższym postępowaniu dowodowym; źródło stopy i kursu; oznaczenie obu stron jednakowe. Próba przed/po na dwóch pozwach, ocena w ciemno
+- 5.87 (2026-12-29): Wymogi formalne każdego dokumentu: odwołania do macierzy niezależne od kraju
+- 5.86 (2026-12-29): Wymogi formalne każdego dokumentu: macierz umów, regulaminów, spółek, pełnomocnictw, HR i RODO (WF-GATE) oraz wiersze i bramka dla każdego wzoru pisma prostego
+- 5.85 (2026-12-29): Wymogi formalne każdego pisma: macierz § 2b (środki zaskarżenia KPC/PPSA/KPK, komornik, urzędy, organy podatkowe, wypowiedzenie umowy o pracę), ELI 2026-12-29
+- 5.84 (2026-12-29): Dane pierwszego pisma: kontrola osoba po osobie, adres i numer wpisu pełnomocnika w bloku stron, PESEL tylko powoda/wnioskodawcy, PPSA art. 46 i KPK art. 119 (ELI 2026-12-29)
+- 5.83 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+- 5.82 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-14: fakt opisany w tekście raz, powtórzony tylko w tabeli, w innym miejscu odesłanie nazywające fakt; PNP-15: kiedy tabela (zdarzenia, przyznania, twierdzenia a akta, składniki żądania, role przeciwników)
+- 5.81 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-13: słowa i dokumenty przeciwnika przeciw niemu (przyznania, sprzeczności, obrona dowodząca przesłanki, dylemat, własna miara, powołane orzeczenie); test przed/po 13,4 → 14,3 z 16
+- 5.80 (2026-12-27): MOD-BUDOWA-ARGUMENTU PNP-3, PNP-7…PNP-12: najmocniejszy argument przeciwnika, umocowanie podpisującego, przedawnienie, dokument u przeciwnika, wymagalność każdej kwoty, podstawa miary obniżenia kary
+- 5.79 (2026-12-27): Pismo nie podważa własnych dokumentów strony (numer rejestrowy z akt przypisany innemu podmiotowi idzie do uwag), każda kwota żądania ma tytuł, zapłatę wykazuje najpierw własny dokument
+- 5.78 (2026-12-27): Pismo nie pracuje za przeciwnika: jedno piętro warunków w żądaniu, ustępstwa i podpowiedzi tylko w uwagach dla użytkownika; numer rejestrowy z umowy wpisany zamiast pustego pola
+- 5.77 (2026-12-26): MOD-FAKTY: założenie zamiast pustego pola przy poleceniu „przyjmij założenia”; ZADANIA-UBOCZNE: art. 5 UTH a status wierzyciela
+- 5.76 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
 - 5.75 (2026-12-25): MOD-OPLATY wczytywany przy pozwie i środkach zaskarżenia; zasada doliczania do WPS odsetek od innej kwoty niż dochodzona (art. 19-21 KPC, SN II CZ 13/10)
 - 5.74 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
 - 5.73 (2026-12-22): Wyróżnienia w uzasadnieniu: każdy punkt zaczyna się numerem i krótką wytłuszczoną tezą, bez wytłuszczeń wewnątrz zdań (FORMAL-CHECK, MOD-SZABLONY, M4-struktura)

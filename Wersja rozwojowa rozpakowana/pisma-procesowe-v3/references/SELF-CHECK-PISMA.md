@@ -83,6 +83,9 @@
      ✅ [VER: URL, data]    → po faktycznym web_search/web_fetch — dane potwierdzone
      ⚠️ [ROZBIEŻNOŚĆ: opis] → weryfikacja ujawniła niezgodność akt z rejestrem
      ⛔ [NIEODCZYTALNY]     → brak dostępu; użyj danych z akt z ⚠️ [NIEWERYFIKOWANE]
+                              Numer rejestrowy strony, który stoi w umowie albo innym dokumencie z akt, WPISZ do
+                              oznaczenia stron. Pustego pola nie wstawiaj (wyjątek: PNP-6). Poza pismem podaj źródło („numer z umowy,
+                              porównać z odpisem przed podpisem”). Bez odczytania odpisu nie pisz „według aktualnego odpisu”.
 
    SPRAWDŹ TERAZ:
      □ Czy wszystkie podmioty w aktach/materiałach są na liście ⬛?     TAK/NIE
@@ -157,6 +160,8 @@
   role i fakty z rejestr.json, nie ze streszczenia (RT-8).
 □ WYMOGI FORMALNE: macierz elementów pisma z `JUR:wymogi-formalne-pism` – sąd z wydziałem, strony z rolami
   i adresami, elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika? Brak = nie generuję .docx.
+  Odhacz osoba po osobie (małoletni, przedstawiciel, pełnomocnik: adres i nr wpisu w bloku stron, nie w stopce);
+  środek zaskarżenia, dalsze pismo, inny tryb: wiersz § 2b tego modułu.
 □ FORMAL-VALIDATOR (checklists) — uruchomiony jako uzupełnienie HYBRID w W3.5?
 □ BLOK J MOD-WALIDACJA — twierdzenia o statusie aktów przeszły przez FSL/LSL?
 □ LEGAL-QUALITY-GATE (W3.6a Krok 2) — wynik PASS lub PASS-WITH-WARNING (nie FAIL)?

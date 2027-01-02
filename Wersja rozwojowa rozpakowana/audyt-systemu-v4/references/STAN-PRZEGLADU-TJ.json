@@ -1,6 +1,6 @@
 {
  "opis": "Stan przeglądu tekstów jednolitych (audit_tj_inventory.py --stan). ostatni_przeglad: dzień ostatniego zakończonego przeglądu; następny przyrostowy obejmuje t.j. ogłoszone od tego dnia włącznie. Zapis tylko po przebiegu bez błędu API. tytuly: pamięć metryk numerów powołanych w korpusie (pusta = najbliższy przebieg pełny).",
- "ostatni_przeglad": "2026-12-25",
+ "ostatni_przeglad": "2027-01-01",
  "historia": [
   {
    "od": null,
@@ -38,6 +38,32 @@
   {
    "od": "2026-12-23",
    "do": "2026-12-25",
+   "tryb": "przyrostowy",
+   "nowe_tj": [],
+   "naprawione": 0,
+   "nieaktualne_przed_naprawa": 0
+  },
+  {
+   "od": "2026-12-25",
+   "do": "2026-12-29",
+   "tryb": "przyrostowy",
+   "nowe_tj": [],
+   "naprawione": 0,
+   "nieaktualne_przed_naprawa": 0
+  },
+  {
+   "od": "2026-12-29",
+   "do": "2026-12-30",
+   "tryb": "przyrostowy",
+   "nowe_tj": [
+    "2026/1781"
+   ],
+   "naprawione": 16,
+   "nieaktualne_przed_naprawa": 16
+  },
+  {
+   "od": "2026-12-30",
+   "do": "2027-01-01",
    "tryb": "przyrostowy",
    "nowe_tj": [],
    "naprawione": 0,
@@ -882,6 +908,7 @@
   "2022/1618": "Obwieszczenie Ministra Zdrowia z dnia 11 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie zakresu znajomości języka polskiego niezbędnej do wykonywania zawodu fizjoterapeuty oraz egzaminu ze znajomości języka polskiego",
   "2022/1621": "Obwieszczenie Ministra Zdrowia z dnia 11 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie odbywania praktyki w aptece przez technika farmaceutycznego",
   "2022/164": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 14 grudnia 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Energii w sprawie rodzajów programów i projektów przeznaczonych do realizacji w ramach Krajowego systemu zielonych inwestycji",
+  "2022/1644": "Rozporządzenie Ministra Edukacji i Nauki z dnia 1 sierpnia 2022 r. w sprawie egzaminu maturalnego",
   "2022/165": "Obwieszczenie Ministra Zdrowia z dnia 24 listopada 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie badań psychologicznych osób ubiegających się o uprawnienia do kierowania pojazdami, kierowców oraz osób wykonujących pracę na stanowisku kierowcy",
   "2022/1670": "Obwieszczenie Ministra Rozwoju i Technologii z dnia 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju w sprawie standardów technicznych wykonywania geodezyjnych pomiarów sytuacyjnych i wysokościowych oraz opracowywania i przekazywania wyników tych pomiarów do państwowego zasobu geodezyjnego i kartograficznego",
   "2022/1679": "Obwieszczenie Ministra Rozwoju i Technologii z dnia 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju w sprawie szczegółowego zakresu i formy projektu budowlanego",
@@ -2502,6 +2529,8 @@
   "2026/1737": "Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 7 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania bibliotek do niektórych bibliotek naukowych oraz ustalenia ich wykazu",
   "2026/1761": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Służbie Ochrony Państwa",
   "2026/1767": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldycznej",
+  "2026/1772": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo o stowarzyszeniach",
+  "2026/1781": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Policji",
   "2026/18": "Obwieszczenie Prezesa Rady Ministrów z dnia 7 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie ustalania tożsamości osoby legitymowanej przez funkcjonariusza Służby Ochrony Państwa",
   "2026/181": "Obwieszczenie Ministra Sprawiedliwości z dnia 27 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie stanowisk służbowych oraz stopni funkcjonariuszy Służby Więziennej",
   "2026/186": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy",

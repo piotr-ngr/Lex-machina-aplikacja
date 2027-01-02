@@ -5,7 +5,7 @@
 usług elektronicznych"*.
 
 Przed startem: `view references/generator/rdzen-generowania.md`, następnie
-`view JUR:umowy-essentialia-regulaminy-i-korporacyjne § 1`.
+`view JUR:umowy-essentialia-regulaminy-i-korporacyjne § 1` (razem z § 1a: lista kompletności sklepu).
 
 ---
 
@@ -41,6 +41,7 @@ Zbierz (wg `INTAKE-GAP`):
 3. Warunki świadczenia usług (wymagania techniczne + zakaz treści bezprawnych)
 4. Warunki zawierania i rozwiązywania umów o świadczenie usług
 5. [ŚCIEŻKA E-COMMERCE] Zamówienia, płatności, dostawa, prawo odstąpienia
+   + załączniki: pouczenie o odstąpieniu i formularz odstąpienia (zał. nr 1 i 2 do PK)
 6. [ŚCIEŻKA SaaS] Okres rozliczeniowy, SLA, warunki wypowiedzenia subskrypcji
 7. Tryb postępowania reklamacyjnego
 8. Odpowiedzialność usługodawcy / ograniczenia
@@ -52,7 +53,9 @@ Zatrzymaj się i pokaż szkielet (R6), chyba że tryb express.
 
 ### KROK 3 — TREŚĆ
 
-Wypełnij treścią wg `style-format-generowania.md`. Dla ŚCIEŻKI E-COMMERCE/UGC —
+Wypełnij treścią wg `style-format-generowania.md`. Dla ŚCIEŻKI E-COMMERCE przejdź przed
+oddaniem listę kompletności §1a z `JUR:umowy-essentialia-regulaminy-i-korporacyjne`: każdy punkt jest
+w tekście albo w uwagach z powodem pominięcia. Dla ŚCIEŻKI E-COMMERCE/UGC —
 **przed** finalizacją uruchom `JUR:umowy-shared-abusive-clauses` na cały projekt
 (nie tylko wyrywkowo), ponieważ regulamin generowany od zera dla konsumentów
 jest najczęstszym miejscem nieświadomego wprowadzenia klauzuli abuzywnej
@@ -68,12 +71,15 @@ eksportem — regulaminy konsumenckie niemal zawsze kwalifikują się do „ligh
 legal design", patrz LD-P.6), z dodatkowym punktem bramki:
 
 ```
-5. Klauzule abuzywne — skan JUR:umowy-shared-abusive-clauses wykonany i czysty?
-6. Legal design — wynik D1–D5 ≥ 30/50 (60%)?
+6. Klauzule abuzywne — skan JUR:umowy-shared-abusive-clauses wykonany i czysty?
+7. Legal design — wynik D1–D5 ≥ 30/50 (60%)?
 ```
 
-Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + (jeśli .docx)
-`STRIP-VER-GATE` + `POST-VALIDATION`, identycznie jak w generatorze umów.
+WF-GATE dla regulaminu (`JUR:wymogi-formalne-dokumentow`, WF-3) obejmuje też drogę wprowadzenia: doręczenie wzorca
+przed umową, uzgodnienie lub konsultację, ogłoszenie i datę wejścia w życie.
+
+Po potwierdzeniu → finalna wersja + `HYBRID-VALIDATION` + `POST-VALIDATION`
++ (jeśli .docx) `STRIP-VER-GATE`, identycznie jak w generatorze umów.
 
 ### Disclaimer
 
